@@ -1,0 +1,81 @@
+.page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.content {
+  margin-top: var(--nav-h);
+  flex: 1;
+  padding: 52px var(--page-px);
+  display: flex;
+  flex-direction: row;
+  gap: 48px;
+  overflow: hidden;
+}
+
+/* ── Left panel ── */
+.details {
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  flex-shrink: 0;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 900;
+  font-style: italic;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.meta {
+  font-size: 0.9rem;
+  color: var(--gray-4);
+  margin-bottom: 36px;
+}
+
+/* ── Place list ── */
+.placeList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.placeItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.placeName {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.placeSubtitle {
+  font-size: 0.875rem;
+  color: var(--gray-4);
+  margin-left: 20px;
+}
+
+.leg {
+  margin-left: 20px;
+  margin-top: 8px;
+  padding-left: 12px;
+  border-left: 2px solid var(--gray-2);
+  font-size: 0.875rem;
+  color: var(--gray-3);
+}
+
+/* ── Right panel (map) ── */
+.mapPanel {
+  flex: 1;
+  flex-wrap: wrap;
+  border-radius: 12px;
+  overflow: hidden;
+}
