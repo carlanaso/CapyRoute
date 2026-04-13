@@ -1,0 +1,124 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* hero */
+.hero {
+  margin-top: var(--nav-h);
+  padding: 80px var(--page-px);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  background: var(--white);
+  border-bottom: 1px solid var(--gray-2);
+}
+
+.heroLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.headline {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.2vw, 2.8rem);
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.sub {
+  font-size: 0.95rem;
+  font-style: italic;
+  line-height: 1.7;
+  color: var(--gray-4);
+  max-width: 400px;
+}
+
+/* Tech chips */
+.techGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.techChip {
+  background: var(--gray-1);
+  border: 1px solid var(--gray-2);
+  border-radius: 10px;
+  padding: 18px 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink);
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: background 0.15s;
+}
+
+.techChip:hover {
+  background: var(--white);
+}
+
+.teamSection {
+  background: var(--dark-2);
+  padding: 56px var(--page-px) 72px;
+  flex: 1;
+}
+
+.teamTitle {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 32px;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Team card */
+.teamCard {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 32px 20px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--gray-1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+}
+
+.nameBar {
+  width: 100%;
+  background: var(--ink);
+  color: var(--white);
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.role {
+  font-size: 0.78rem;
+  color: var(--gray-4);
+  text-align: center;
+}
